@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prajakta's Makeover | Premium Makeup Artist & Hair Stylist</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Discover professional bridal makeovers, party makeup, and hair styling services by Prajakta. Elegant and glowing makeovers customized to enhance your natural beauty.">
+  <meta name="keywords" content="makeup artist, bridal makeover, hair stylist, makeup studio, party makeup, Prajakta's Makeover">
+  <meta name="author" content="Prajakta">
+  
+  <!-- Google Fonts - Outfit & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Header & Navigation -->
+  <header class="main-header">
+    <div class="container header-container">
+      <a href="#" class="logo-link">
+        <h1 class="logo-text">Prajakta's <span>Makeover</span></h1>
+      </a>
+      
+      <nav class="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#booking" class="nav-link booking-btn-nav">Book Now</a></li>
+          <li><a href="#dashboard" class="nav-link dashboard-toggle"><i class="fa-solid fa-chart-line"></i> Dashboard</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-glow-1"></div>
+      <div class="hero-glow-2"></div>
+      <div class="container hero-container">
+        <div class="hero-content scroll-reveal">
+          <span class="hero-subtitle">Professional Makeup Artist & Stylist</span>
+          <h2 class="hero-title">Enhancing Your <br><span class="accent-text">Natural Radiance</span></h2>
+          <p class="hero-description">Creating bespoke, elegant looks for weddings, editorials, and special occasions. Feel confident, stunning, and uniquely you on your special day.</p>
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary hover-effect">Book Consultation</a>
+            <a href="#services" class="btn btn-secondary hover-effect">View Services</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">5+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">400+</span>
+              <span class="stat-label">Happy Brides</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">4.9★</span>
+              <span class="stat-label">Google Rating</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Hero Visual Section -->
+        <div class="hero-visual scroll-reveal delay-1">
+          <div class="art-frame">
+            <!-- REPLACE: Insert Hero/Signature Portrait image here (e.g., path: /images/hero-portrait.jpg) -->
+            <img src="/img/WhatsApp Image 2026-06-10 at 2.52.06 PM (1).jpeg" alt="Prajakta's Signature Portrait" class="hero-portrait-img">
+            <div class="floating-badge badge-1">
+              <i class="fa-solid fa-star text-gold"></i>
+              <span>Bridal Specialist</span>
+            </div>
+            <div class="floating-badge badge-2">
+              <i class="fa-solid fa-heart text-pink"></i>
+              <span>HD Makeup</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-subtitle">What I Do</span>
+          <h2 class="section-title">Exclusive Makeover Services</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service Card 1 -->
+          <div class="service-card scroll-reveal">
+            <div class="service-icon">
+              <i class="fa-solid fa-crown"></i>
+            </div>
+            <h3 class="service-title">Bridal Makeover</h3>
+            <p class="service-desc">Timeless HD/Airbrush makeup tailored to look breathtaking in photos and flawless in person on your wedding day.</p>
+            <span class="service-includes">Includes: Consultation, Draping & Hair</span>
+            <a href="#booking" class="service-link book-service-trigger" data-service="Bridal Makeover">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="service-card scroll-reveal delay-1">
+            <div class="service-icon">
+              <i class="fa-solid fa-gem"></i>
+            </div>
+            <h3 class="service-title">Engagement & Roka</h3>
+            <p class="service-desc">Sophisticated, dewy, or glam look matching your outfit and pre-wedding functions perfectly.</p>
+            <span class="service-includes">Includes: Hair Styling & Jewelry Setting</span>
+            <a href="#booking" class="service-link book-service-trigger" data-service="Engagement / Roka">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="service-card scroll-reveal delay-2">
+            <div class="service-icon">
+              <i class="fa-solid fa-champagne-glasses"></i>
+            </div>
+            <h3 class="service-title">Party & Guest Makeup</h3>
+            <p class="service-desc">Elegant, lightweight makeup highlighting your features for receptions, cocktails, or festivals.</p>
+            <span class="service-includes">Includes: Standard Hair Styling</span>
+            <a href="#booking" class="service-link book-service-trigger" data-service="Party / Guest Makeup">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service Card 4 -->
+          <div class="service-card scroll-reveal">
+            <div class="service-icon">
+              <i class="fa-solid fa-camera-retro"></i>
+            </div>
+            <h3 class="service-title">Editorial & Fashion</h3>
+            <p class="service-desc">Creative, high-fashion, and camera-ready makeup design for photo shoots, runways, and commercials.</p>
+            <span class="service-includes">Includes: Custom Concept Support</span>
+            <a href="#booking" class="service-link book-service-trigger" data-service="Editorial / Fashion">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service Card 5 -->
+          <div class="service-card scroll-reveal delay-1">
+            <div class="service-icon">
+              <i class="fa-solid fa-scissors"></i>
+            </div>
+            <h3 class="service-title">Hair Styling & Draping</h3>
+            <p class="service-desc">Elegant updos, messy braids, Hollywood waves, and precise saree/dupatta draping.</p>
+            <span class="service-includes">Includes: Extensions Placement</span>
+            <a href="#booking" class="service-link book-service-trigger" data-service="Hair Styling & Draping">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service Card 6 -->
+          <div class="service-card scroll-reveal delay-2">
+            <div class="service-icon">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h3 class="service-title">Self-Makeup Workshop</h3>
+            <p class="service-desc">1-on-1 personalized masterclass teaching you daily, corporate, and quick glam makeup steps.</p>
+            <span class="service-includes">Includes: Product Recommendations</span>
+            <a href="#booking" class="service-link book-service-trigger" data-service="Self-Makeup Workshop">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Gallery Section (Blank Image Places with Shimmer) -->
+    <section id="portfolio" class="portfolio-section">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-subtitle">My Portfolio</span>
+          <h2 class="section-title">Visual Transformations</h2>
+          <p class="section-description">A collection of custom looks curated for brides, magazines, and events. Image files will be added here soon.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Portfolio Card 1 -->
+          <div class="portfolio-card scroll-reveal">
+            <div class="portfolio-placeholder">
+              <!-- REPLACE: Insert Portfolio Card 1 Image here (e.g. /images/portfolio/bridal-glam.jpg) -->
+              <img src="/img/WhatsApp Image 2026-06-10 at 2.52.06 PM.jpeg" alt="Royal Bridal Glam">
+            </div>
+            <div class="portfolio-info">
+              <h4>Royal Bridal Glam</h4>
+              <span>Bridal / HD Airbrush</span>
+            </div>
+          </div>
+
+          <!-- Portfolio Card 2 -->
+          <div class="portfolio-card scroll-reveal delay-1">
+            <div class="portfolio-placeholder">
+              <!-- REPLACE: Insert Portfolio Card 2 Image here (e.g. /images/portfolio/pastel-roka.jpg) -->
+              <img src="/img/WhatsApp Image 2026-06-10 at 2.52.06 PM (2).jpeg" alt="Subtle Pastel Roka">
+            </div>
+            <div class="portfolio-info">
+              <h4>Subtle Pastel Roka</h4>
+              <span>Pre-Wedding / Dewy Finish</span>
+            </div>
+          </div>
+
+          <!-- Portfolio Card 3 -->
+          <div class="portfolio-card scroll-reveal delay-2">
+            <div class="portfolio-placeholder">
+              <!-- REPLACE: Insert Portfolio Card 3 Image here (e.g. /images/portfolio/high-fashion.jpg) -->
+              <img src="/img/WhatsApp Image 2026-06-10 at 2.52.07 PM.jpeg" alt="High Fashion Dewy">
+            </div>
+            <div class="portfolio-info">
+              <h4>High Fashion Dewy</h4>
+              <span>Editorial / Glossy Lips</span>
+            </div>
+          </div>
+
+          <!-- Portfolio Card 4 -->
+          <div class="portfolio-card scroll-reveal">
+            <div class="portfolio-placeholder">
+              <!-- REPLACE: Insert Portfolio Card 4 Image here (e.g. /images/portfolio/cocktail-sparkle.jpg) -->
+              <img src="/img/WhatsApp Image 2026-06-10 at 2.52.07 PM (1).jpeg" alt="Cocktail Night Sparkle" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="portfolio-info">
+              <h4>Cocktail Night Sparkle</h4>
+              <span>Party / Smokey Eyes</span>
+            </div>
+          </div>
+
+          <!-- Portfolio Card 5 -->
+          <div class="portfolio-card scroll-reveal delay-1">
+            <div class="portfolio-placeholder">
+              <!-- REPLACE: Insert Portfolio Card 5 Image here (e.g. /images/portfolio/traditional-elegance.jpg) -->
+              <img src="/img/WhatsApp Image 2026-06-10 at 2.52.08 PM.jpeg" alt="Classic Saree Draping & Bun" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="portfolio-info">
+              <h4>Traditional Elegance</h4>
+              <span>Hair Styling & Draping</span>
+            </div>
+          </div>
+
+          <!-- Portfolio Card 6 -->
+          <div class="portfolio-card scroll-reveal delay-2">
+            <div class="portfolio-placeholder">
+              <!-- REPLACE: Insert Portfolio Card 6 Image here (e.g. /images/portfolio/runway-concept.jpg) -->
+              <img src="https://via.placeholder.com/350x380/f3e8ff/7091f5?text=Runway+Concept" alt="Creative Runway Concept" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="portfolio-info">
+              <h4>Runway Concept</h4>
+              <span>Editorial / Creative Graphic Line</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="about-glow-1"></div>
+      <div class="container about-container">
+        <!-- About Profile Image -->
+        <div class="about-visual scroll-reveal">
+          <div class="about-frame">
+            <!-- REPLACE: Insert Prajakta's profile headshot portrait here (e.g., path: /images/prajakta-profile.jpg) -->
+            <img src="/img/Acer_Wallpaper_01_3840x2400 - Copy.jpg" alt="Prajakta Portrait" class="about-portrait-img">
+          </div>
+        </div>
+
+        <div class="about-content scroll-reveal delay-1">
+          <span class="section-subtitle">Meet the Artist</span>
+          <h2 class="section-title">Behind the Artistry: Prajakta</h2>
+          <div class="section-divider-left"></div>
+          <p class="about-text-lead">Hi, I'm Prajakta. I believe makeup is not a mask that hides your beauty, but a powerful tool that reveals and elevates your unique self.</p>
+          <p class="about-text-detail">With over 5 years of training and professional makeup experience, I have developed a style defined by luminous skin, seamless blending, and customized color harmony. Specializing in high-definition bridal and fashion photography makeup, I make sure every brushstroke is meticulously placed so that you glow both in front of the lens and in real life.</p>
+          <p class="about-text-detail">I source only premium, international products (like Dior, NARS, MAC, and Charlotte Tilbury) to deliver long-lasting, skin-friendly results tailored to your skin type.</p>
+          
+          <div class="about-philosophies">
+            <div class="philosophy-item">
+              <i class="fa-solid fa-spa"></i>
+              <div>
+                <h5>Skin-First Approach</h5>
+                <p>Prioritizing skin prep for a radiant, non-cakey dewy finish.</p>
+              </div>
+            </div>
+            <div class="philosophy-item">
+              <i class="fa-solid fa-wand-magic"></i>
+              <div>
+                <h5>Tailored Harmonization</h5>
+                <p>Colors and styles selected to match your outfit, features, and vibe.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="booking" class="booking-section">
+      <div class="booking-glow-1"></div>
+      <div class="container booking-container">
+        <div class="booking-header scroll-reveal">
+          <span class="section-subtitle">Book Your Slot</span>
+          <h2 class="section-title">Schedule A Makeover</h2>
+          <p>Complete the form below to request a session. I will review details and confirm your date via email/phone within 24 hours.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="booking-box scroll-reveal delay-1">
+          <form id="appointmentForm" class="booking-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name"><i class="fa-solid fa-user"></i> Full Name</label>
+                <input type="text" id="name" name="name" required placeholder="e.g., Prajakta Patil">
+              </div>
+
+              <div class="form-group">
+                <label for="email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="e.g., mail@example.com">
+              </div>
+
+              <div class="form-group">
+                <label for="phone"><i class="fa-solid fa-phone"></i> Phone Number</label>
+                <input type="tel" id="phone" name="phone" required placeholder="e.g., +91 9876543210">
+              </div>
+
+              <div class="form-group">
+                <label for="service"><i class="fa-solid fa-sparkles"></i> Select Service</label>
+                <select id="service" name="service" required>
+                  <option value="" disabled selected>Choose a makeover type...</option>
+                  <option value="Bridal Makeover">Bridal Makeover</option>
+                  <option value="Engagement / Roka">Engagement & Roka Makeup</option>
+                  <option value="Party / Guest Makeup">Party & Guest Makeup</option>
+                  <option value="Editorial / Fashion">Editorial & Fashion Makeup</option>
+                  <option value="Hair Styling & Draping">Hair Styling & Draping</option>
+                  <option value="Self-Makeup Workshop">Self-Makeup Workshop</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="date"><i class="fa-solid fa-calendar-days"></i> Booking Date</label>
+                <input type="date" id="date" name="date" required>
+              </div>
+
+              <div class="form-group">
+                <label for="time"><i class="fa-solid fa-clock"></i> Preferred Time Slot</label>
+                <select id="time" name="time" required>
+                  <option value="" disabled selected>Select preferred hours...</option>
+                  <option value="Early Morning (05:00 AM - 08:00 AM)">Early Morning (05:00 AM - 08:00 AM)</option>
+                  <option value="Morning (08:00 AM - 12:00 PM)">Morning (08:00 AM - 12:00 PM)</option>
+                  <option value="Afternoon (12:00 PM - 04:00 PM)">Afternoon (12:00 PM - 04:00 PM)</option>
+                  <option value="Evening (04:00 PM - 08:00 PM)">Evening (04:00 PM - 08:00 PM)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group textarea-group">
+              <label for="notes"><i class="fa-solid fa-comment-dots"></i> Special Notes / Requirements</label>
+              <textarea id="notes" name="notes" rows="4" placeholder="Mention outfit details, allergy history, or specific draping styles..."></textarea>
+            </div>
+
+            <div class="form-status" id="formStatus"></div>
+
+            <button type="submit" class="btn btn-primary btn-block hover-effect" id="submitBtn">
+              <span class="btn-text">Submit Booking Request</span>
+              <span class="btn-loader"><i class="fa-solid fa-circle-notch fa-spin"></i> Processing...</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admin Dashboard Section -->
+    <section id="dashboard" class="dashboard-section hidden">
+      <div class="container">
+        <div class="dashboard-header">
+          <div>
+            <span class="dashboard-badge"><i class="fa-solid fa-shield-halved"></i> Makeup Studio Admin</span>
+            <h2>Bookings Manager</h2>
+          </div>
+          <button class="btn btn-secondary dashboard-close"><i class="fa-solid fa-xmark"></i> Close Dashboard</button>
+        </div>
+
+        <div class="dashboard-stats-row">
+          <div class="db-stat-card">
+            <h4>Total Bookings</h4>
+            <p id="statTotal">0</p>
+          </div>
+          <div class="db-stat-card">
+            <h4>Confirmed</h4>
+            <p id="statConfirmed" class="text-success">0</p>
+          </div>
+          <div class="db-stat-card">
+            <h4>Pending Review</h4>
+            <p id="statPending" class="text-warning">0</p>
+          </div>
+          <div class="db-stat-card">
+            <h4>System Database</h4>
+            <p id="statDb" class="text-primary">Detecting...</p>
+          </div>
+        </div>
+
+        <div class="dashboard-controls">
+          <div class="search-filter">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="dbSearch" placeholder="Search client name or phone...">
+          </div>
+          <div class="status-filter">
+            <select id="dbStatusFilter">
+              <option value="All">All Statuses</option>
+              <option value="Pending">Pending</option>
+              <option value="Confirmed">Confirmed</option>
+              <option value="Completed">Completed</option>
+              <option value="Cancelled">Cancelled</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-container">
+          <table class="bookings-table">
+            <thead>
+              <tr>
+                <th>Client Details</th>
+                <th>Service Requested</th>
+                <th>Schedule Date & Time</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="bookingsTableBody">
+              <!-- Dynamically populated -->
+              <tr>
+                <td colspan="5" class="table-empty">Loading bookings...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <h3>Prajakta's <span>Makeover</span></h3>
+        <p>Crafting flawless aesthetics, radiant finishes, and unforgettable beauty profiles for your most treasured life milestones.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col link-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#about">About Me</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col contact-col">
+        <h4>Get In Touch</h4>
+        <div class="contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Glamour Studio, 4th Floor, Cool Square, Mumbai, India</span>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <span>+91 98765 43210</span>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>prajakta.makeovers@gmail.com</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Prajakta's Makeover. All Rights Reserved. Designed with Cool Aesthetics.</p>
+    </div>
+  </footer>
+
+  <!-- Client-side Javascript -->
+  <script src="app.js"></script>
+</body>
+</html>
